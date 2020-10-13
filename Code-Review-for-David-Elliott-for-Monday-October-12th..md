@@ -1,0 +1,7 @@
+I started the project by installing anaconda, and some other tools. Got the project setup and checked the GET requests via the browser, and then used curl to test the POST. I did spend a lot of time looking over the __init__.py file and create_app class. I saw numerous places where variables werent being used and probably should be. I didn't change them on the code because I wasn't sure, but I would like to discuss the def mean, median and spectrum codes with you in the interview. I also added a variety of data, and changed the dtype and the data, which got it to work but I don't think at this point I was able to verify the math. After a few questions are answered I think I could do a much more thorough code review. 
+
+Broadly, some of my code review suggestions for the code, would be to add more docstrings that are pydoc, or whichever tool, compatible, for easy documentation. I'm not sure all the imports are necessary and would check to make sure. 
+
+I spent a lot of time, relearning docker, it quite frustrated me that it took awhile, because I have used it before so I was determined to do it. My container can be downloaded at https://hub.docker.com/repository/docker/dave2081/b_interview. As you can see in the code repository I added a Dockerfile, and also a quick node script that can be used to check the mean function, if I had some more time, I would add an argument to the command line so it could be used for scripting. 
+
+I finally added around 4 tests, the details of which you can see in the commit or the code itself. 
